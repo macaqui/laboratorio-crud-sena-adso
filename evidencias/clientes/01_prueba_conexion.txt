@@ -1,0 +1,9 @@
+=== Prueba de conexión ===
+Conexión exitosa a la base de datos.
+
+=== Listado de clientes ===
+  ID: 1 | Ana Gómez | CC-1001 | ana.gomez@example.com
+  ID: 2 | Carlos Pérez | CC-1002 | carlos.perez@example.com
+  ID: 3 | María Rodríguez | CC-1003 | maria.rodriguez@example.com
+  ID: 4 | Luis Martínez | CC-1004 | luis.martinez@example.com
+  ID: 5 | Sofía Herrera | CC-1005 | sofia.herrera@example.com

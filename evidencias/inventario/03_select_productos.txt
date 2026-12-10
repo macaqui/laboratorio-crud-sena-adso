@@ -1,0 +1,10 @@
+ id |       nombre        |  precio   | cantidad 
+----+---------------------+-----------+----------
+  1 | Teclado mecánico    | 189000.00 |       25
+  2 | Mouse inalámbrico   |  75000.00 |       40
+  3 | Monitor 24 pulgadas | 650000.00 |       10
+  4 | Audífonos Bluetooth | 220000.00 |       15
+  5 | Webcam HD 1080p     | 130000.00 |       30
+  6 | USB 32GB            |  25000.00 |       50
+(6 filas)
+
